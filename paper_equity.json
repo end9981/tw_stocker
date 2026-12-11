@@ -9,7 +9,7 @@
       "sl": 43.1,
       "entry_date": "2026-11-17",
       "shares": 294.0,
-      "day_count": 15
+      "day_count": 16
     },
     "2610": {
       "entry": 22.5,
@@ -17,7 +17,7 @@
       "sl": 19.7,
       "entry_date": "2026-11-25",
       "shares": 699.0,
-      "day_count": 9
+      "day_count": 10
     },
     "3661": {
       "entry": 3915.0,
@@ -25,7 +25,7 @@
       "sl": 3026.2,
       "entry_date": "2026-11-25",
       "shares": 4.0,
-      "day_count": 9
+      "day_count": 10
     },
     "3044": {
       "entry": 536.0,
@@ -33,7 +33,7 @@
       "sl": 410.1,
       "entry_date": "2026-12-03",
       "shares": 24.0,
-      "day_count": 4
+      "day_count": 5
     },
     "2603": {
       "entry": 260.0,
@@ -41,7 +41,7 @@
       "sl": 227.8,
       "entry_date": "2026-12-07",
       "shares": 50.0,
-      "day_count": 2
+      "day_count": 3
     },
     "2395": {
       "entry": 673.0,
@@ -49,7 +49,7 @@
       "sl": 564.2,
       "entry_date": "2026-12-09",
       "shares": 20.0,
-      "day_count": 0
+      "day_count": 1
     }
   },
   "closed_trades": [
@@ -1951,6 +1951,13 @@
       "capital": 119385.0,
       "n_positions": 6,
       "n_closed_today": 1
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 199403.0,
+      "capital": 119385.0,
+      "n_positions": 6,
+      "n_closed_today": 0
     }
   ],
   "daily_signals": [
@@ -3891,6 +3898,18 @@
         "2603",
         "1216",
         "6446"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "tickers": [
+        "3661",
+        "2395",
+        "2412",
+        "2603",
+        "1216",
+        "6446",
+        "3044"
       ]
     }
   ]
